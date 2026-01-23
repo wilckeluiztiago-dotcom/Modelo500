@@ -1,6 +1,6 @@
 # 🌦️ Modelo Climático do Brasil
 
-**Sistema Avançado de Análise Climática com Integração Python-R**
+**Sistema de Análise Climática com Integração Python-R**
 
 **Autor:** Luiz Tiago Wilcke
 
